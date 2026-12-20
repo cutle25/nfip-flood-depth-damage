@@ -1,0 +1,12 @@
+check,stratum,readable_elevated_lower,readable_elevated_higher,not_readable,not_readable_too_few_claims
+flood type,other (not interpreted),0,0,13,12
+flood type,rainfall,4,0,9,6
+flood type,riverine,4,0,9,4
+flood type,tidal,10,0,3,3
+era,2021+,0,0,13,13
+era,pre-2021,9,0,4,3
+state,Louisiana,8,0,5,5
+state,New Jersey,0,4,9,8
+state,North Carolina,2,0,11,11
+state,Texas,7,0,6,6
+state,all other states,5,0,8,3

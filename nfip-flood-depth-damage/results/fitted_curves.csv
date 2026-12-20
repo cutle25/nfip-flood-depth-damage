@@ -1,0 +1,4 @@
+fit,floor,ceiling,midpoint_ft,steepness,rise_start_ft,rise_end_ft,weighted_sse,bins_missed_by_more_than_2_se,bins_fitted
+pooled,0.26,0.995,9.1,1.36,7.5,10.7,232.9,12,19
+non-elevated,0.303,0.998,8.9,1.68,7.6,10.2,227.8,9,19
+elevated,0.142,0.989,10.0,0.67,6.7,13.2,58.2,5,19
